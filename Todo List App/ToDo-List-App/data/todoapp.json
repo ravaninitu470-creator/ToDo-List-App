@@ -1,0 +1,28 @@
+{
+    "todos":[
+
+        {
+           "id":"1",
+           "title":"finish college work",
+           "description":"finish javascript dom topic",
+           "status":"pending",
+           "date":"05-07-2026"
+        },
+
+          {
+           "id":"2",
+           "title":"do mernstack project",
+           "description":"finish backend",
+           "status":"pending",
+           "date":"05-07-2026"
+        },
+
+          {
+           "id":"3",
+           "title":"preparation from exams",
+           "description":"revise java",
+           "status":"pending",
+           "date":"05-07-2026"
+        }
+    ]
+}
